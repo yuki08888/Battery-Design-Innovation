@@ -1,0 +1,77 @@
+{
+    "id": "e85ee960-7e57-4ed8-ba52-f7931b96c180",
+    "name": "コンテキスト図",
+    "class_name": "FreeDiagram",
+    "nodes": [
+        {
+            "class_name": "DiagramNode",
+            "id": "6a071357-26a2-4575-a913-1fa6d86772aa",
+            "element_id": "6a071357-26a2-4575-a913-1fa6d86772aa",
+            "x": -18.666666666666664,
+            "y": 45.55555555555554,
+            "width": 151.11111111111111,
+            "height": 80
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "0cb82eea-78ac-4c4e-ac04-1a8f4a7d306c",
+            "element_id": "0cb82eea-78ac-4c4e-ac04-1a8f4a7d306c",
+            "x": -6.44444444444443,
+            "y": 282.22222222222223,
+            "width": 138.88888888888889,
+            "height": 80
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "8befacc5-9aa6-43ae-ab1a-76bdfb9376a8",
+            "element_id": "8befacc5-9aa6-43ae-ab1a-76bdfb9376a8",
+            "x": 468,
+            "y": 45.55555555555554,
+            "width": 172.22222222222223,
+            "height": 80
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "a4236a8d-cd21-4bab-a047-695334dfff37",
+            "element_id": "a4236a8d-cd21-4bab-a047-695334dfff37",
+            "x": 468,
+            "y": 282.22222222222223,
+            "width": 172.22222222222223,
+            "height": 80
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "54530f3c-1f57-4d43-877e-3e62190dd63a",
+            "element_id": "54530f3c-1f57-4d43-877e-3e62190dd63a",
+            "x": 230.2222222222222,
+            "y": 167.77777777777777,
+            "width": 138.88888888888889,
+            "height": 80
+        }
+    ],
+    "edges": [
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "4315adc3-6d1a-45fa-b193-63fced46fe31",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "28a7cf15-6652-4593-917a-500c2978dc3d",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "40c4b470-f5fc-40fc-a7df-aae0a7ee5ac2",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "8e437c31-0143-4293-9f25-4afc9ea97750",
+            "routing": "bezier"
+        }
+    ],
+    "scale": 0.9,
+    "offset_x": 56.8,
+    "offset_y": 56.0
+}

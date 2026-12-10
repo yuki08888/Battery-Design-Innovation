@@ -1,0 +1,118 @@
+{
+    "id": "cd24f17d-f0e5-48b1-ac3f-c3e793258c99",
+    "name": "81PL電池パック システムコンテキスト - ブロック定義図",
+    "class_name": "FreeDiagram",
+    "nodes": [
+        {
+            "class_name": "DiagramNode",
+            "id": "27e443b9-691a-4058-8bd4-1fc2515a9953",
+            "element_id": "27e443b9-691a-4058-8bd4-1fc2515a9953",
+            "x": 384.625,
+            "y": 32.5,
+            "width": 268.75,
+            "height": 70
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "0cb82eea-78ac-4c4e-ac04-1a8f4a7d306c",
+            "element_id": "0cb82eea-78ac-4c4e-ac04-1a8f4a7d306c",
+            "x": 234.0,
+            "y": 200.0,
+            "width": 160,
+            "height": 70
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "6a071357-26a2-4575-a913-1fa6d86772aa",
+            "element_id": "6a071357-26a2-4575-a913-1fa6d86772aa",
+            "x": 40.0,
+            "y": 200.0,
+            "width": 160,
+            "height": 70
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "a4236a8d-cd21-4bab-a047-695334dfff37",
+            "element_id": "a4236a8d-cd21-4bab-a047-695334dfff37",
+            "x": 622,
+            "y": 200,
+            "width": 160,
+            "height": 70
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "54530f3c-1f57-4d43-877e-3e62190dd63a",
+            "element_id": "54530f3c-1f57-4d43-877e-3e62190dd63a",
+            "x": 885.6666666666666,
+            "y": 32.5,
+            "width": 180,
+            "height": 70
+        },
+        {
+            "class_name": "DiagramNode",
+            "id": "8befacc5-9aa6-43ae-ab1a-76bdfb9376a8",
+            "element_id": "8befacc5-9aa6-43ae-ab1a-76bdfb9376a8",
+            "x": 428,
+            "y": 200,
+            "width": 160,
+            "height": 70
+        }
+    ],
+    "edges": [
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "cc75ba6a-83d0-4aaf-97d4-b3c5c6e08826",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "18ad858a-4c57-48ac-87e6-8bc466f42182",
+            "routing": "bezier",
+            "control_point": {
+                "x": 325.34124755859375,
+                "y": 145.4325408935547
+            }
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "dd916e80-4ff5-4bca-8696-aaf593dd7294",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "ded45d15-913e-4148-a49b-20e179e21a38",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "b3c32834-20e9-4679-af82-17848d9f62be",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "4315adc3-6d1a-45fa-b193-63fced46fe31",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "8e437c31-0143-4293-9f25-4afc9ea97750",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "28a7cf15-6652-4593-917a-500c2978dc3d",
+            "routing": "bezier"
+        },
+        {
+            "class_name": "DiagramEdge",
+            "element_id": "40c4b470-f5fc-40fc-a7df-aae0a7ee5ac2",
+            "routing": "bezier"
+        }
+    ],
+    "scale": 0.2,
+    "offset_x": -488.5869565217391,
+    "offset_y": 774.036231884058,
+    "visible_relation_types": [
+        "composition"
+    ]
+}
