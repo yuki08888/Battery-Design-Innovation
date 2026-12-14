@@ -39,6 +39,26 @@
       "method": "impact",
       "status": "draft",
       "updated_at": "2026-11-11T06:43:37Z"
+    },
+    {
+      "id": "9b525765-21ca-4903-b4c4-7206bf864ac8",
+      "name": "BBM要求仕様書_241209改訂 DRBFM",
+      "item_type": "file",
+      "parent_id": null,
+      "order": 4,
+      "method": "drbfm",
+      "status": "draft",
+      "updated_at": "2026-12-14T03:49:59Z"
+    },
+    {
+      "id": "a2ed239b-5520-473e-863d-cd667eb75dca",
+      "name": "あああ",
+      "item_type": "file",
+      "parent_id": null,
+      "order": 5,
+      "method": "drbfm",
+      "status": "draft",
+      "updated_at": "2026-12-14T04:29:10Z"
     }
   ],
   "schema_version": 1

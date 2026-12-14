@@ -230,22 +230,48 @@
             "parent_id": "b105cb3b-5525-4eb0-9ed5-73b04f98a029",
             "icon_key": "HubOutlined",
             "icon_color": null
+        },
+        {
+            "id": "13df4fdf-2b64-4732-9d48-64bfd59341a1",
+            "name": "構造が満たす要求",
+            "parent_id": "5577bb06-7518-4443-8351-3ba209fe1637",
+            "icon_key": "GridOnOutlined",
+            "icon_color": null
+        },
+        {
+            "id": "fe0cd6d9-7193-4d91-8687-c03886ed06be",
+            "name": "要求",
+            "parent_id": "5577bb06-7518-4443-8351-3ba209fe1637",
+            "icon_key": "GridOnOutlined",
+            "icon_color": null
+        },
+        {
+            "id": "23e9ada0-6490-4a9a-8336-7d9ae0ec2994",
+            "name": "BBM要求仕様書_241209改訂 DRBFM",
+            "parent_id": "",
+            "icon_key": "CompareArrowsOutlined",
+            "icon_color": null
+        },
+        {
+            "id": "f5b2af53-8815-4318-b542-27606cd671b5",
+            "name": "あああ",
+            "parent_id": "",
+            "icon_key": "CompareArrowsOutlined",
+            "icon_color": null
         }
     ],
     "current_tab_ids": [
-        "7672d2f0-cbca-47cd-b88d-111d8875006d",
-        "9ebbce52-406e-4fcb-a972-c91d7f8c08cb",
-        "31b31a9b-ffbc-42e6-af92-ff871b146635",
-        "cb329995-8041-480c-9e68-eee030732253",
         "9751a2b1-7e7d-4b1a-93bc-66f2d9e859fb",
         "1fcb0dc4-e491-44ef-ab82-2bc832fc467a",
         "781fc0e1-ce93-405e-a73e-9b05ea0bf9d1",
         "c004f0eb-190f-4c55-9ea8-31612d2202c7",
         "cd24f17d-f0e5-48b1-ac3f-c3e793258c99",
-        "e85ee960-7e57-4ed8-ba52-f7931b96c180",
-        "f0d34f59-afc5-493e-b470-6ea9f849ea8e"
+        "f0d34f59-afc5-493e-b470-6ea9f849ea8e",
+        "13df4fdf-2b64-4732-9d48-64bfd59341a1",
+        "fe0cd6d9-7193-4d91-8687-c03886ed06be",
+        "f5b2af53-8815-4318-b542-27606cd671b5"
     ],
-    "current_view_id": "f0d34f59-afc5-493e-b470-6ea9f849ea8e",
+    "current_view_id": "f5b2af53-8815-4318-b542-27606cd671b5",
     "split_tab_ids": [],
     "split_view_id": null,
     "split_ratio": 50.0,
